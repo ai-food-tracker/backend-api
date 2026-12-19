@@ -1,4 +1,4 @@
-package com.aifoodtracker.backend_api;
+package com.aifoodtracker.backend_api.auth;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

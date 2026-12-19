@@ -1,4 +1,4 @@
-package com.aifoodtracker.backend_api;
+package com.aifoodtracker.backend_api.auth;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.crypto.password.PasswordEncoder;

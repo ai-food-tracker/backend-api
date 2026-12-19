@@ -1,4 +1,4 @@
-package com.aifoodtracker.backend_api;
+package com.aifoodtracker.backend_api.auth;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.JwtException;
