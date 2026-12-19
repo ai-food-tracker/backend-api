@@ -57,6 +57,7 @@ public class ScanController {
                 .flatMap(Optional::stream)
                 .toList();
 
-        return ResponseEntity.ok(Map.of("suggestions", suggestions));
+        boolean confident = !suggestions.isEmpty() && suggestions.get(0).confidence() >= 0.5;
+        return ResponseEntity.ok(Map.of("suggestions", suggestions, "confident", confident));
     }
 }
