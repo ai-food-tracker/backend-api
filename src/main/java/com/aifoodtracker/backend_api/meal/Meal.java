@@ -25,6 +25,7 @@ public class Meal {
     private double carbs;
     private double fat;
     private Instant loggedAt;
+    private String mealType;     // BREAKFAST, LUNCH, SNACK or DINNER (null for old meals)
 
     public Meal() {}
 
@@ -51,4 +52,14 @@ public class Meal {
     public double getCarbs() { return carbs; }
     public double getFat() { return fat; }
     public Instant getLoggedAt() { return loggedAt; }
+    public String getMealType() { return mealType; }
+
+    public void setDishKey(String dishKey) { this.dishKey = dishKey; }
+    public void setDisplayName(String displayName) { this.displayName = displayName; }
+    public void setPortion(double portion) { this.portion = portion; }
+    public void setCalories(int calories) { this.calories = calories; }
+    public void setProtein(double protein) { this.protein = protein; }
+    public void setCarbs(double carbs) { this.carbs = carbs; }
+    public void setFat(double fat) { this.fat = fat; }
+    public void setMealType(String mealType) { this.mealType = mealType; }
 }
